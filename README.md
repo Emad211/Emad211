@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.jpg" alt="Emad Karimi · AI Engineer" width="100%"/>
+  <img src="./banner-v2.jpg" alt="Emad Karimi · AI Engineer" width="100%"/>
 </p>
 
 <p align="center">
