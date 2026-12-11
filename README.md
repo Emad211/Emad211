@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:13A89E&height=210&section=header&text=Emad%20Karimi&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20AI%20Agents%20%C2%B7%20Automation%20%C2%B7%20Persian%20Document%20AI&descSize=17&descAlignY=58" alt="Emad Karimi" width="100%"/>
+  <img src="./banner.jpg" alt="Emad Karimi · AI Engineer" width="100%"/>
 </p>
 
 <p align="center">
@@ -128,6 +128,20 @@ Local GPU extraction of text, formulas, tables and images from PDFs and Office f
   <img src="https://img.shields.io/badge/NLP-Persian%20OCR%20%26%20PDF-0B1F3A?style=flat-square" alt="Persian NLP"/>
   <img src="https://img.shields.io/badge/Agents-Automation-13A89E?style=flat-square" alt="Agents"/>
 </p>
+
+---
+
+### 📈 GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Emad211&theme=dark&background=0B1F3A&ring=13A89E&fire=13A89E&currStreakLabel=13A89E&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8FB3C4&stroke=1E3A5F&hide_border=true" alt="GitHub streak"/>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Emad211/Emad211/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Emad211/Emad211/output/github-snake.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Emad211/Emad211/output/github-snake-dark.svg"/>
+</picture>
 
 ---
 
