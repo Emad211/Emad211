@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/emad-karimi-934721206/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=13A89E&center=true&vCenter=true&width=640&lines=AI+Agents+%26+LLM+Automation;Persian+Document+AI+(PDF+%2F+OCR);MCP+Servers+%26+Agent+Tooling;Building+Halqe+for+chronic+care" alt="Typing SVG"/></a>
+  <a href="https://www.linkedin.com/in/emadkarimi/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=13A89E&center=true&vCenter=true&width=640&lines=AI+Agents+%26+LLM+Automation;Persian+Document+AI+(PDF+%2F+OCR);MCP+Servers+%26+Agent+Tooling;Building+Halqe+for+chronic+care" alt="Typing SVG"/></a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/emad-karimi-934721206/"><img src="https://img.shields.io/badge/LinkedIn-Emad%20Karimi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/emadkarimi/"><img src="https://img.shields.io/badge/LinkedIn-Emad%20Karimi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://instagram.com/emad_builds_systems"><img src="https://img.shields.io/badge/Instagram-emad__builds__systems-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <a href="https://halqehealth.ir/"><img src="https://img.shields.io/badge/Halqe-halqehealth.ir-13A89E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Halqe"/></a>
   <img src="https://img.shields.io/badge/Gorgan-Iran-0B1F3A?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Gorgan, Iran"/>
@@ -44,7 +44,7 @@ I find the repetitive work inside a business and hand it to AI: document pipelin
 | 🔌 **MCP & integrations** | Connecting AI tools to your systems through the Model Context Protocol |
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/emad-karimi-934721206/"><img src="https://img.shields.io/badge/Have%20a%20project%3F-Message%20me%20on%20LinkedIn-13A89E?style=for-the-badge&logo=linkedin&logoColor=white" alt="Work with me"/></a>
+  <a href="https://www.linkedin.com/in/emadkarimi/"><img src="https://img.shields.io/badge/Have%20a%20project%3F-Message%20me%20on%20LinkedIn-13A89E?style=for-the-badge&logo=linkedin&logoColor=white" alt="Work with me"/></a>
 </p>
 
 ---
