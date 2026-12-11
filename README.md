@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/emad-karimi-934721206/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=13A89E&center=true&vCenter=true&width=640&lines=AI+Agents+%26+LLM+Automation;Persian+Document+AI+(PDF+%2F+OCR);MCP+Servers+%26+Agent+Tooling;Building+Halqe+%26+Hamgam" alt="Typing SVG"/></a>
+  <a href="https://www.linkedin.com/in/emad-karimi-934721206/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=13A89E&center=true&vCenter=true&width=640&lines=AI+Agents+%26+LLM+Automation;Persian+Document+AI+(PDF+%2F+OCR);MCP+Servers+%26+Agent+Tooling;Building+Halqe+for+chronic+care" alt="Typing SVG"/></a>
 </p>
 
 <p align="center">
@@ -53,27 +53,13 @@ I find the repetitive work inside a business and hand it to AI: document pipelin
 
 - 🩺 Growing **[Halqe](https://halqehealth.ir/)**, chronic-disease follow-up running at a 24-hour clinic in Gorgan
 - 🪶 Building **[Simorgh](https://github.com/Emad211/Simorgh)**, a Persian-first agent OS
-- 🎙️ Shipping **[Hamgam](https://github.com/Emad211/hamgam)**, an offline voice teleprompter for creators
+- 🔌 Hardening **[Desktop MCP Bridge](https://github.com/Emad211/Desktop-MCP-Bridge)**, a safe bridge between AI and the Windows desktop
 
 ---
 
 ### 🚀 Featured projects
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-**[🎙️ Hamgam](https://github.com/Emad211/hamgam)** · Kotlin<br/>
-Offline Persian + English voice teleprompter for Android. The script follows your voice; nothing leaves the phone.
-
-</td>
-<td width="50%" valign="top">
-
-**[🧩 Mermaid Studio](https://github.com/Emad211/mermaid-studio)** · JavaScript<br/>
-Fully local Mermaid toolkit: CLI and web GUI with live preview, export to SVG, PNG, PDF and more, completely offline.
-
-</td>
-</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -102,12 +88,26 @@ Local GPU extraction of text, formulas, tables and images from PDFs and Office f
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+**[🧩 Mermaid Studio](https://github.com/Emad211/mermaid-studio)** · JavaScript<br/>
+Fully local Mermaid toolkit: CLI and web GUI with live preview, export to SVG, PNG, PDF and more, completely offline.
+
+</td>
+<td width="50%" valign="top">
+
+**[🖼️ AI Product Image API](https://github.com/Emad211/ai-product-image-api)** · Python<br/>
+Async FastAPI service for AI product image generation and editing, with SQLite jobs and HTTP callbacks.
+
+</td>
+</tr>
 </table>
 
 <details>
 <summary><b>More projects</b></summary>
 
-- **[ai-product-image-api](https://github.com/Emad211/ai-product-image-api)**: async FastAPI service for AI product image generation and editing
+- **[hamgam](https://github.com/Emad211/hamgam)**: offline Persian + English voice teleprompter for Android
 - **[dental_research_analyzer](https://github.com/Emad211/dental_research_analyzer)**: PDF extraction, OCR and multi-model statistics for research papers
 - **[daro-ta-key-daram](https://github.com/Emad211/daro-ta-key-daram)**: offline Persian Android app that tracks medicine supply and reminds you to refill
 - **[khoshhesab](https://github.com/Emad211/khoshhesab)**: free, private, offline personal finance app (Flutter)
